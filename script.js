@@ -1,5 +1,10 @@
 
 function contactWhatsApp() {
+    // Facebook Pixel Contact Event Tracking
+    if (typeof fbq !== 'undefined') {
+        fbq('track', 'Contact');
+    }
+    
     // अपना WhatsApp नंबर यहाँ डालें (बिना + के, देश कोड के साथ)
     const phoneNumber = "918684000287"; // SELL GOLD GOHANA
     const message = "नमस्ते! मैं सोना बेचना चाहता/चाहती हूँ। कृपया रेट बताएं।";
