@@ -7,17 +7,17 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    background: white;
     min-height: 100vh;
-    padding: 10px;
+    padding: 5px;
 }
 
 .container {
-    max-width: 400px;
+    max-width: 350px;
     margin: 0 auto;
     background: white;
     border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     overflow: hidden;
 }
 
@@ -25,7 +25,7 @@ header {
     background: linear-gradient(45deg, #d4af37, #ffd700);
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 15px;
 }
 
 header h1 {
@@ -40,7 +40,7 @@ header h1 {
 }
 
 main {
-    padding: 20px;
+    padding: 15px;
 }
 
 .hero-section h2 {
@@ -53,22 +53,23 @@ main {
 .gold-types {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin-bottom: 25px;
+    gap: 8px;
+    margin-bottom: 15px;
 }
 
 .gold-item {
     background: #f8f9fa;
-    padding: 15px;
+    padding: 10px;
     text-align: center;
-    border-radius: 10px;
+    border-radius: 8px;
     border: 2px solid #ffd700;
     font-weight: bold;
     color: #333;
+    font-size: 0.9em;
 }
 
 .benefits {
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 .benefits h3 {
@@ -99,11 +100,11 @@ main {
 .whatsapp-btn, .visit-btn {
     display: block;
     width: 100%;
-    padding: 15px;
-    margin: 10px 0;
+    padding: 12px;
+    margin: 8px 0;
     border: none;
-    border-radius: 10px;
-    font-size: 1.2em;
+    border-radius: 8px;
+    font-size: 1.1em;
     font-weight: bold;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -151,8 +152,8 @@ footer {
     background: #333;
     color: white;
     text-align: center;
-    padding: 15px;
-    font-size: 0.9em;
+    padding: 10px;
+    font-size: 0.8em;
 }
 
 /* Mobile optimizations */
