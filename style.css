@@ -29,13 +29,13 @@ header {
 }
 
 header h1 {
-    font-size: 2.2em;
-    margin-bottom: 5px;
+    font-size: 1.8em;
+    margin-bottom: 3px;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
 }
 
 .tagline {
-    font-size: 1.1em;
+    font-size: 0.9em;
     opacity: 0.9;
 }
 
@@ -46,8 +46,8 @@ main {
 .hero-section h2 {
     text-align: center;
     color: #d4af37;
-    margin-bottom: 15px;
-    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-size: 1.3em;
 }
 
 .gold-types {
@@ -74,8 +74,9 @@ main {
 
 .benefits h3 {
     color: #d4af37;
-    margin-bottom: 15px;
+    margin-bottom: 8px;
     text-align: center;
+    font-size: 1.1em;
 }
 
 .benefits ul {
@@ -83,8 +84,8 @@ main {
 }
 
 .benefits li {
-    padding: 8px 0;
-    font-size: 1.1em;
+    padding: 4px 0;
+    font-size: 0.95em;
     color: #333;
 }
 
@@ -94,7 +95,8 @@ main {
 
 .contact-section h3 {
     color: #d4af37;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
+    font-size: 1.1em;
 }
 
 .whatsapp-btn, .visit-btn {
