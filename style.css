@@ -174,5 +174,6 @@ footer {
     
     .gold-types {
         grid-template-columns: 1fr;
+        gap: 6px;
     }
 }
