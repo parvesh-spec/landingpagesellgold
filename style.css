@@ -1,4 +1,175 @@
-html {
-  height: 100%;
-  width: 100%;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    min-height: 100vh;
+    padding: 10px;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(45deg, #d4af37, #ffd700);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.tagline {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+main {
+    padding: 20px;
+}
+
+.hero-section h2 {
+    text-align: center;
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.gold-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.gold-item {
+    background: #f8f9fa;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid #ffd700;
+    font-weight: bold;
+    color: #333;
+}
+
+.benefits {
+    margin-bottom: 25px;
+}
+
+.benefits h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.benefits ul {
+    list-style: none;
+}
+
+.benefits li {
+    padding: 8px 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.whatsapp-btn, .visit-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+    color: white;
+}
+
+.whatsapp-btn:hover {
+    background: #128c7e;
+    transform: translateY(-2px);
+}
+
+.visit-btn {
+    background: #007bff;
+    color: white;
+}
+
+.visit-btn:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+.location {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #ffd700;
+}
+
+.location h4 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.location p {
+    margin: 5px 0;
+    color: #333;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+/* Mobile optimizations */
+@media (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+    
+    .container {
+        max-width: 100%;
+    }
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    .gold-types {
+        grid-template-columns: 1fr;
+    }
 }

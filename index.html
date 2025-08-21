@@ -1,16 +1,64 @@
+
 <!DOCTYPE html>
-<html>
-
+<html lang="hi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Buyer - सोना खरीदार</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <div class="container">
+        <header>
+            <h1>🏆 Gold Buyer</h1>
+            <p class="tagline">सोना बेचें - तुरंत पैसा पाएं</p>
+        </header>
 
+        <main>
+            <div class="hero-section">
+                <h2>हम खरीदते हैं:</h2>
+                <div class="gold-types">
+                    <div class="gold-item">💍 गहने</div>
+                    <div class="gold-item">🪙 सिक्के</div>
+                    <div class="gold-item">📿 चेन</div>
+                    <div class="gold-item">👑 बर्तन</div>
+                </div>
+            </div>
+
+            <div class="benefits">
+                <h3>क्यों चुनें हमें?</h3>
+                <ul>
+                    <li>✅ बेस्ट रेट गारंटी</li>
+                    <li>✅ तुरंत कैश पेमेंट</li>
+                    <li>✅ ऑनलाइन टेस्टिंग</li>
+                    <li>✅ भरोसेमंद सेवा</li>
+                </ul>
+            </div>
+
+            <div class="contact-section">
+                <h3>संपर्क करें</h3>
+                <button class="whatsapp-btn" onclick="contactWhatsApp()">
+                    📱 WhatsApp पर संपर्क करें
+                </button>
+                
+                <button class="visit-btn" onclick="showLocation()">
+                    📍 दुकान पर आएं
+                </button>
+            </div>
+
+            <div class="location" id="location" style="display: none;">
+                <h4>हमारा पता:</h4>
+                <p>📍 [यहाँ अपना पता लिखें]</p>
+                <p>🕒 समय: सुबह 10 बजे से रात 8 बजे तक</p>
+                <p>📞 फोन: [यहाँ अपना नंबर लिखें]</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>विश्वसनीय सोना खरीदार - आपका भरोसेमंद साथी</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
