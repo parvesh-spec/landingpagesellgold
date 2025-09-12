@@ -7,7 +7,7 @@ function contactWhatsApp() {
     
     // अपना WhatsApp नंबर यहाँ डालें (बिना + के, देश कोड के साथ)
     const phoneNumber = "918684000287"; // SELL GOLD GOHANA
-    const message = "मुझे जानकारी चाहिए";
+    const message = "मुझे gold बेचना है";
     
     const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappURL, '_blank');
